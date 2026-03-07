@@ -30,8 +30,8 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 DEBUG = True
 SECRET_KEY = 'django-insecure-g8p#!hwk$84bjnsk--&mx&8s=-p)0u)7yd(n39rrs-jqor^1w0'
 
-API_KEY = os.getenv("KEY")
-ALLOWED_HOSTS = []
+API_KEY = os.getenv("API_KEY")
+ALLOWED_HoST=["*"]
 
 
 # Application definition
