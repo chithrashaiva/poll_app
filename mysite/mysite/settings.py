@@ -28,11 +28,10 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
-SECRET_KEY = os.getenv("SECRET_KEY")
+SECRET_KEY = 'django-insecure-g8p#!hwk$84bjnsk--&mx&8s=-p)0u)7yd(n39rrs-jqor^1w0'
 
-DEBUG = os.getenv("DEBUG") == "True"
 API_KEY = os.getenv("KEY")
-ALLOWED_HOSTS = ["*"]
+ALLOWED_HOSTS = []
 
 
 # Application definition
