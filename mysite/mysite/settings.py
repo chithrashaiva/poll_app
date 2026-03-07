@@ -11,10 +11,6 @@ https://docs.djangoproject.com/en/6.0/ref/settings/
 """
 
 from pathlib import Path
-import os
-from dotenv import load_dotenv
-
-load_dotenv()
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -29,8 +25,6 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 SECRET_KEY = 'django-insecure-g8p#!hwk$84bjnsk--&mx&8s=-p)0u)7yd(n39rrs-jqor^1w0'
-
-API_KEY = os.getenv("API_KEY")
 ALLOWED_HoST=["*"]
 
 
